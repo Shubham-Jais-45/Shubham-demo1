@@ -1,4 +1,4 @@
 # Shubham-demo1
 this is my first repository
 <br>
-Author - Shubham jaiswal
+Author - Shubham (Jaiswal Sales)
